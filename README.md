@@ -1,4 +1,5 @@
-AI-Translation of the original russian book "Истоки моих поступков" by "Никита Капернаумов"
+AI-Translation of the original russian book "Истоки моих поступков" by "Никита Капернаумов"  
+04 april 2026
 
 For those interested in the author’s personality: a reconstruction of the first thirteen years of life up to 2007. One of the largest childhood autobiographies ever (over half a million words across four books). AI comparisons include Proust, Limonov, and some Knausgård. Here, however — complete anti-literature, no artistry at all, and consistently very deep psychology.
 
